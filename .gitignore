@@ -244,3 +244,6 @@ credentials
 
 # macOS
 .DS_Store
+
+# Generated Lambda deployment package
+/terraform/lambda.zip
