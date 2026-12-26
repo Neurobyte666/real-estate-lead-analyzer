@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate Lead Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Real Estate Lead Analyzer</h1>
+    <p>Turn unstructured real estate inquiries into structured information and evaluate the completeness of each lead.</p>
+    <h2>Property Inquiry</h2>
+    <textarea rows="8" cols="60" placeholder="Enter your real estate inquiry here" id="inquiry"></textarea>
+    <button type="button" id="analyzeButton">Analyze Inquiry</button>
+
+    <div class="results">
+        <h2>Analysis Results</h2>
+        <p id="location">Location: -</p>
+        <p id="budget">Budget: -</p>
+        <p id="timeline">Timeline: -</p>
+        <p id="score">Lead Score: -</p>
+        <p id="missingInformation">Missing Information: -</p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
